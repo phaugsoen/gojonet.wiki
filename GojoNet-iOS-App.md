@@ -87,6 +87,13 @@ https://icloud.developer.apple.com/dashboard/?environment=development#iCloud.se.
 We will need som better/easier way to do this later on (from the App itself?)
 
 
+## Photo uploading ##
+All photos are stored at flickr.com. All properties have a _reference number_, eg. H1001.
+The app will search flickr.com for photos with that name belonging to the user gojophoto@yahoo.com.
+
+The photos in the gallery have the same namn but with the extension H1001_nnn. 
+
+This makes it very easy to administrate the photos separately from the app data.
 
 
 
