@@ -53,10 +53,10 @@ The new view contains a scrollable table/list with all details about the propert
 (does not work right now). There is also a share button to make it possible to mail/text
 the property to someone (does not work).
 
-I am NOT sure if all the attributes are interesting or if some are missing etc. Need help
+* I am NOT sure if all the attributes are interesting or if some are missing etc. Need help
 with this.
 
-The field above the blue button "Show more" can contain a lot of text. The 
+* The field above the blue button "Show more" can contain a lot of text. The 
 purpose of the button is to expand the view to show it all.
 
 * For every property there are information about the broker/agent, his phone, email and also
@@ -93,7 +93,7 @@ https://icloud.developer.apple.com/dashboard/?environment=development#iCloud.se.
 We will need som better/easier way to do this later on (from the App itself?)
 
 
-* **Much more to come...**
+* **Much more to come...and details**
 
 ## Photo uploading ##
 All photos are stored at flickr.com. All properties have a _reference number_, eg. H1001.
