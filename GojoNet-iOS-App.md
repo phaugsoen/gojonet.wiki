@@ -88,9 +88,12 @@ dashboard at Apple.
 
 https://icloud.developer.apple.com/dashboard/?environment=development#iCloud.se.haugsoen.gojonet
 
+(requires login)
+
 We will need som better/easier way to do this later on (from the App itself?)
 
-* Much more to come...
+
+* **Much more to come...**
 
 ## Photo uploading ##
 All photos are stored at flickr.com. All properties have a _reference number_, eg. H1001.
@@ -109,7 +112,7 @@ same in Ethiopia!?
 
 * Sample data 
 
-
+* More to come...
 
 
 ## Misc ##
