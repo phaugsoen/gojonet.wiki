@@ -103,7 +103,7 @@ The photos in the gallery have the same namn but with the extension H1001_nnn.
 
 This makes it very easy to administrate the photos separately from the app data.
 
-
+The main photo of a property is the one with the earliest upload date. Eg. first upload this picture and have ut as cover image. Later on, upload photos for the gallery with the same ref (eg H2002) but adding _nn at the end.
 
 ## Information I will need ##
 
